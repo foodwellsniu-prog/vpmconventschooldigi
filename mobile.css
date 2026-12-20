@@ -1,0 +1,91 @@
+/* ===== Mobile and tablet layout for SchoolVerse ===== */
+html{-webkit-text-size-adjust:100%}
+img{max-width:100%}
+
+@media(max-width:900px){
+  /* sidebar drawer */
+  .side{width:260px;z-index:60;box-shadow:0 0 40px rgba(0,0,0,.3)}
+  body.nav-open::after{content:"";position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:55}
+  body.nav-open{overflow:hidden}
+
+  /* top bar */
+  .top{flex-wrap:wrap;gap:8px;padding:10px 12px}
+  .page-t{font-size:15px;letter-spacing:1px}
+  .clk small{display:none}
+  .clk b{font-size:14px}
+  .user{padding:4px}
+  .user span{display:none}
+  #xlBtn{font-size:0;padding:8px 10px}
+  #xlBtn svg{width:18px;height:18px;margin:0}
+  .gs{display:block!important;order:10;flex:1 1 100%}
+  .gs input{width:100%}
+  .gs-res{min-width:0;width:100%}
+
+  /* content */
+  .content{padding:16px 12px 40px}
+  .pg-head{flex-direction:column;align-items:flex-start}
+  .pg-head h1,.hello h1{font-size:21px}
+  .acts{width:100%}
+  .acts .btn-p,.acts .btn-g{flex:1;justify-content:center}
+  .cards{grid-template-columns:repeat(2,1fr)!important;gap:12px}
+  .sc{padding:14px}
+  .sc .val{font-size:24px}
+  .sc .lab{font-size:10px}
+  .panel{padding:14px}
+  .row{grid-template-columns:1fr!important}
+  .panel canvas{height:220px}
+
+  /* filters and tabs */
+  .tools{flex-direction:column;align-items:stretch}
+  .tools select,.tools input[type=date],.tools .fl,.mon-in{width:100%}
+  .sbox{min-width:0}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;width:100%;-webkit-overflow-scrolling:touch}
+  .tab{white-space:nowrap;flex:none;padding:10px 14px}
+
+  /* tables scroll sideways inside their box */
+  .tbl-wrap{-webkit-overflow-scrolling:touch}
+  .ib{width:40px;height:40px}
+
+  /* popups */
+  .ov{padding:10px;align-items:flex-end}
+  .md,.md.sm{max-width:100%!important;padding:18px;max-height:92vh}
+  .fg{grid-template-columns:1fr!important}
+  .mf{flex-wrap:wrap}
+  .mf .btn-p,.mf .btn-g,.mf .btn-d{flex:1;justify-content:center}
+  .toast{left:12px;right:12px;bottom:12px;text-align:center}
+  .two{grid-template-columns:1fr}
+
+  /* forms: 16px stops iPhone from zooming in */
+  input,select,textarea{font-size:16px!important}
+  .mk-in{width:64px}
+
+  /* receipt, certificate, report card */
+  .rcpt{padding:16px}
+  .rc-h b{font-size:15px}
+  .rc-m{font-size:12px}
+  .rp-sum span{min-width:45%}
+  .rp-cards div{min-width:45%}
+}
+
+@media(max-width:480px){
+  .cards{grid-template-columns:1fr 1fr!important}
+  .sc .val{font-size:21px}
+  .fstats{grid-template-columns:1fr}
+  .att-row{flex-wrap:wrap}
+  .seg{width:100%}
+  .seg button{flex:1}
+  .who small{display:none}
+}
+
+@media(max-width:360px){
+  .cards{grid-template-columns:1fr!important}
+}
+
+/* login page on phones */
+@media(max-width:900px){
+  .stage{padding:80px 14px 60px;gap:24px}
+  .hero{max-width:100%}
+  .tilt{width:100%}
+  .card{max-width:100%}
+  .topbar{padding:10px 14px}
+}
