@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V.P.M. Convent School | SchoolVerse</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+
+<!-- BOOT SCREEN -->
+<div id="boot">
+  <div class="boot-ring"></div>
+  <div class="boot-title">SCHOOLVERSE</div>
+  <div class="boot-line" id="bootLine">Initializing system...</div>
+  <div class="boot-bar"><i id="bootBar"></i></div>
+</div>
+
+<!-- WELCOME OVERLAY -->
+<div id="welcome">
+  <div class="w-ring"></div>
+  <h2 id="wText">Welcome</h2>
+  <p id="wSub">Access Granted</p>
+  <div class="boot-bar"><i id="wBar"></i></div>
+</div>
+
+<div class="aurora"><span></span><span></span><span></span></div>
+<canvas id="bg"></canvas>
+<div class="grid-overlay"></div>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+
+<header class="topbar">
+  
+  <div class="clock"><b id="clock">--:--:--</b><small id="date"></small></div>
+</header>
+
+<main class="stage">
+
+  <!-- LEFT : BRANDING -->
+  <section class="hero">
+    <div class="logo-box">
+      <div class="ring"></div><div class="ring ring2"></div><div class="ring ring3"></div>
+      <div class="logo-inner">
+        <img src="assets/images/logo.jpeg" alt="VPM Logo"
+             onerror="this.style.display='none';document.getElementById('fallback').style.display='flex'">
+        <span id="fallback">VPM</span>
+      </div>
+    </div>
+    <h1 class="title">V.P.M. CONVENT SCHOOL</h1>
+    <p class="place">Asaipur &bull; Jodhapur &bull; Bhadohi</p>
+    <p class="motto">ज्ञानम् सर्वार्थ साधनम्</p>
+    <p class="typed" id="typed"></p>
+
+    <div class="stats">
+      <div class="stat"><b data-to="1200" data-suffix="+">0</b><span>Students</span></div>
+      <div class="stat"><b data-to="60" data-suffix="+">0</b><span>Teachers</span></div>
+      <div class="stat"><b data-to="98" data-suffix="%">0</b><span>Results</span></div>
+    </div>
+
+    <div class="chips">
+      <span>Smart Attendance</span>
+      <span>Live Analytics</span>
+      <span>Fee Manager</span>
+      <span>Results</span>
+    </div>
+  </section>
+
+  <!-- RIGHT : LOGIN -->
+  <section class="tilt" id="tilt">
+    <div class="card" id="card">
+      <h2 class="card-h">Secure Login</h2>
+      <p class="card-s">Sign in with your username and password</p>
+
+      
+
+      <form id="loginForm" autocomplete="off">
+        <div class="field">
+          <input type="text" id="user" required placeholder=" ">
+          <label for="user">Username</label>
+          <span class="glow-line"></span>
+        </div>
+        <div class="field">
+          <input type="password" id="pass" required placeholder=" ">
+          <label for="pass">Password</label>
+          <button type="button" class="eye" id="eye" title="Show / Hide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+          <span class="glow-line"></span>
+        </div>
+        <p class="caps" id="caps">Caps Lock is ON</p>
+
+        <div class="row">
+          <label class="check"><input type="checkbox" id="remember"><span></span>Remember me</label>
+          <a href="#" id="forgot">Forgot password?</a>
+        </div>
+
+        <p class="error" id="error"></p>
+        <button type="submit" class="btn" id="btn"><span>LOGIN</span></button>
+      </form>
+
+      <p class="hint" id="hint"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">SchoolVerse &bull; Future of School Management</footer>
+
+<script src="js/particles.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/theme.js"></script>
+</body>
+</html>
+
+
+

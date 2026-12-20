@@ -1,0 +1,44 @@
+﻿@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideL{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
+@keyframes shine{0%{left:-80%}60%,100%{left:140%}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 40px rgba(255,255,255,.15),0 0 90px rgba(200,200,200,.15)}
+  50%{box-shadow:0 0 60px rgba(255,255,255,.35),0 0 120px rgba(200,200,200,.3)}}
+@keyframes warp{to{opacity:0;transform:scale(1.2);filter:blur(12px)}}
+@keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(12vw,10vh)}}
+@keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-14vw,-8vh)}}
+@keyframes drift3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-8vw,10vh) scale(1.3)}}
+@keyframes orbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-40px)}}
+@keyframes gradMove{to{background-position:250% 0}}
+@keyframes ripple{to{transform:scale(4);opacity:0}}
+@keyframes bootOut{to{opacity:0;visibility:hidden;transform:scale(1.1)}}
+
+.aurora span:nth-child(1){animation:drift1 18s ease-in-out infinite}
+.aurora span:nth-child(2){animation:drift2 22s ease-in-out infinite}
+.aurora span:nth-child(3){animation:drift3 26s ease-in-out infinite}
+.o1{animation:orbFloat 7s ease-in-out infinite}
+.o2{animation:orbFloat 9s ease-in-out infinite 1s}
+.o3{animation:orbFloat 11s ease-in-out infinite 2s}
+
+.boot-ring,.w-ring{animation:spin 1s linear infinite}
+#boot.done{animation:bootOut .8s forwards}
+
+.hero{animation:slideL 1.1s cubic-bezier(.2,.8,.2,1) both .2s}
+.card{animation:slideR 1.1s cubic-bezier(.2,.8,.2,1) both .35s,pulseGlow 4s ease-in-out infinite 1.5s}
+.logo-box{animation:floatY 5s ease-in-out infinite}
+.ring{animation:spin 6s linear infinite}
+.ring2{animation:spinRev 9s linear infinite}
+.ring3{animation:spin 14s linear infinite}
+.title{animation:gradMove 5s linear infinite}
+.card.shake{animation:shake .5s}
+.card.success{animation:warp .8s forwards}
+.stat{animation:fadeUp .9s both}
+.stat:nth-child(2){animation-delay:.15s}.stat:nth-child(3){animation-delay:.3s}
+.chips span{animation:fadeUp .9s both}
+.chips span:nth-child(2){animation-delay:.1s}.chips span:nth-child(3){animation-delay:.2s}.chips span:nth-child(4){animation-delay:.3s}
+
